@@ -74,7 +74,7 @@ Alle Maps haben 30 Startplätze, Tag und Nacht mit Straßenlaternen sowie echte 
 
 ### Über unseren Server (am einfachsten)
 
-1. **nightridersAT1** oder **nightridersAT2** in Content Manager öffnen. Welche Map gerade läuft, steht im Servernamen.
+1. **nightridersAT1** oder **nightridersAT2** in Content Manager öffnen. Welche Map gerade läuft, siehst du dort beim Map-Bild. Ist der Installieren-Knopf nach einem Map-Wechsel grau, Content Manager neu starten.
 2. Auf **Install missing content** klicken und den Download abwarten. Bei einer älteren Version heißt der Knopf **Install updates**.
 3. Mit **Strg+J** die Downloads öffnen und dort auf **Install** klicken.
 4. Zurück zum Server, auf **Refresh** und dann auf **Join** klicken.
@@ -153,7 +153,7 @@ Die Daten wurden für das Spiel vereinfacht und bearbeitet. Die genaue Liste lie
 
 Free-roam tracks for Assetto Corsa, built from real roads in Vorarlberg and Tyrol (Austria) with laser scan elevation data. Every track has 30 start places and no AI traffic.
 
-**Install:** open **nightridersAT1** or **nightridersAT2** in Content Manager (the server name shows the current track), press **Install missing content** (or **Install updates**), wait for the download, open the downloads with **Ctrl+J**, press **Install**, then **Refresh** and **Join**. You can also download a zip from the table above and drop it onto Content Manager. Custom Shaders Patch build 2144 or newer is required for the servers.
+**Install:** open **nightridersAT1** or **nightridersAT2** in Content Manager (the server page shows the current track; restart Content Manager if the install button stays grey after a track change), press **Install missing content** (or **Install updates**), wait for the download, open the downloads with **Ctrl+J**, press **Install**, then **Refresh** and **Join**. You can also download a zip from the table above and drop it onto Content Manager. Custom Shaders Patch build 2144 or newer is required for the servers.
 
 **Teleport:** press the **Teleport** button at the left edge of the screen and click an orange point on the map.
 
