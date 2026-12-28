@@ -7,7 +7,7 @@
 *Real Alpine roads for Assetto Corsa: free roam, built from laser scan data*
 
 ![Assetto Corsa](https://img.shields.io/badge/Assetto_Corsa-Freeroam-c00020)
-![Straßen](https://img.shields.io/badge/Stra%C3%9Fen-383_km-2f855a)
+![Straßen](https://img.shields.io/badge/Stra%C3%9Fen-391_km-2f855a)
 ![Startplätze](https://img.shields.io/badge/Startpl%C3%A4tze-30_je_Map-2b6cb0)
 ![Claude Code](https://img.shields.io/badge/gebaut_mit-Claude_Code-d97757)
 
@@ -23,14 +23,14 @@
 
 | Map | Straßen | Gebiet | Download |
 |---|---|---|---|
-| **Alberschwende** | **137 km** | Bregenzerwald: Alberschwende, Schwarzach, Bildstein, Buch, Bödele, Lorena, Schwarzenberg, Egg, Lingenau, Langenegg | [Zip, 1,0 GB](https://github.com/mathiask369/acmaps/releases/download/alberschwende/alberschwende.zip) |
+| **Alberschwende** | **145 km** | Bregenzerwald: Alberschwende, Schwarzach, Bildstein, Buch, Bödele, Lorena, Schwarzenberg, Egg, Schetteregg, Lingenau, Langenegg | [Zip, 1,1 GB](https://github.com/mathiask369/acmaps/releases/download/alberschwende/alberschwende.zip) |
 | **Damüls** | **87 km** | Au, Damüls, Furkajoch, Laterns, Rankweil, Übersaxen, Großes Walsertal, Faschina | [Zip, 1,1 GB](https://github.com/mathiask369/acmaps/releases/download/damuels/damuels.zip) |
 | **Tirol** | **84 km** | Lechtal: Steeg, Kaisers, Häselgehr, Gramais, Hahntennjoch, Imst | [Zip, 1,1 GB](https://github.com/mathiask369/acmaps/releases/download/tirol/tirol.zip) |
 | **Hochtannberg** | **75 km** | Bezau, Au, Schoppernau, Hochtannbergpass, Warth, Lech, Oberlech, Schönenbach | [Zip, 1,0 GB](https://github.com/mathiask369/acmaps/releases/download/hochtannberg/hochtannberg.zip) |
 
 Alle Maps haben 30 Startplätze, Tag und Nacht mit Straßenlaternen sowie echte Mauern, Tunnel, Galerien und Kreuzungen. KI-Verkehr gibt es nicht.
 
-### Alberschwende – 137 km
+### Alberschwende – 145 km
 
 ![Alberschwende im Spiel](bilder/alberschwende_spiel.jpg)
 
