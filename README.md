@@ -7,7 +7,7 @@
 *Real Alpine roads for Assetto Corsa: free roam, built from laser scan data*
 
 ![Assetto Corsa](https://img.shields.io/badge/Assetto_Corsa-Freeroam-c00020)
-![Straßen](https://img.shields.io/badge/Stra%C3%9Fen-391_km-2f855a)
+![Straßen](https://img.shields.io/badge/Stra%C3%9Fen-395_km-2f855a)
 ![Startplätze](https://img.shields.io/badge/Startpl%C3%A4tze-30_je_Map-2b6cb0)
 ![Claude Code](https://img.shields.io/badge/gebaut_mit-Claude_Code-d97757)
 
@@ -23,14 +23,14 @@
 
 | Map | Straßen | Gebiet | Download |
 |---|---|---|---|
-| **Alberschwende** | **145 km** | Bregenzerwald: Alberschwende, Schwarzach, Bildstein, Buch, Bödele, Lorena, Schwarzenberg, Egg, Schetteregg, Lingenau, Langenegg | [Zip, 1,1 GB](https://github.com/mathiask369/acmaps/releases/download/alberschwende/alberschwende.zip) |
+| **Alberschwende** | **149 km** | Bregenzerwald: Alberschwende, Schwarzach, Bildstein mit Bildsteinerstraße, Grub – Vogelsang, Buch, Bödele, Lorena, Schwarzenberg, Egg, Schetteregg, Lingenau, Langenegg | [Zip, 1,2 GB](https://github.com/mathiask369/acmaps/releases/download/alberschwende/alberschwende.zip) |
 | **Damüls** | **87 km** | Au, Damüls, Furkajoch, Laterns, Rankweil, Übersaxen, Großes Walsertal, Faschina | [Zip, 1,1 GB](https://github.com/mathiask369/acmaps/releases/download/damuels/damuels.zip) |
 | **Tirol** | **84 km** | Lechtal: Steeg, Kaisers, Häselgehr, Gramais, Hahntennjoch, Imst | [Zip, 1,1 GB](https://github.com/mathiask369/acmaps/releases/download/tirol/tirol.zip) |
 | **Hochtannberg** | **75 km** | Bezau, Au, Schoppernau, Hochtannbergpass, Warth, Lech, Oberlech, Schönenbach | [Zip, 1,0 GB](https://github.com/mathiask369/acmaps/releases/download/hochtannberg/hochtannberg.zip) |
 
 Alle Maps haben 30 Startplätze, Tag und Nacht mit Straßenlaternen sowie echte Mauern, Tunnel, Galerien und Kreuzungen. KI-Verkehr gibt es nicht.
 
-### Alberschwende – 145 km
+### Alberschwende – 149 km
 
 ![Alberschwende im Spiel](bilder/alberschwende_spiel.jpg)
 
@@ -79,7 +79,7 @@ Alle Maps haben 30 Startplätze, Tag und Nacht mit Straßenlaternen sowie echte 
 3. Mit **Strg+J** die Downloads öffnen und dort auf **Install** klicken.
 4. Zurück zum Server, auf **Refresh** und dann auf **Join** klicken.
 
-Geladen wird nur die Map. Die Autos des Servers brauchst du bereits, siehe [Probleme lösen](#probleme-lösen).
+Geladen wird nur die Map. Die Autos des Servers stammen alle aus dem Spiel und seinen DLC-Paketen, siehe [Probleme lösen](#probleme-lösen).
 
 ### Von Hand
 
@@ -105,7 +105,7 @@ Diese Punkte kann nur jeder auf seinem eigenen PC beheben:
 |---|---|
 | **Es ruckelt alle paar Meter**, obwohl die FPS hoch sind | In Content Manager unter *Settings → Custom Shaders Patch* die Einstellung **Chunks optimization** auf **Disabled** stellen. Bei uns war das die Ursache für alle Hänger. |
 | **„Join“ ist grau** | Es fehlt ein Auto oder die Map. Content Manager zeigt oben unter *Errors*, was fehlt. Auch ein einziges fehlendes Auto sperrt den Beitritt. |
-| **Autos fehlen** | Die meisten Autos sind Mods anderer Leute. Wir dürfen sie nicht mitliefern, bitte lade sie bei den jeweiligen Machern. |
+| **Autos fehlen** | Alle Autos auf den Servern stammen von Kunos, also aus dem Spiel und seinen DLC-Paketen. Mods brauchst du keine. Fehlt ein Auto, fehlt dir das passende DLC-Paket. |
 | **„Install missing content“ ist grau** | Meistens läuft der Download schon. Mit **Strg+J** nachsehen. |
 | **Kein Knopf zum Installieren** | Content Manager neu starten und beim Server zweimal auf **Refresh** klicken. |
 | **Kein Teleport-Knopf** | Map aktualisieren (*Install updates*) und Custom Shaders Patch aktualisieren. |
@@ -160,7 +160,7 @@ Free-roam tracks for Assetto Corsa, built from real roads in Vorarlberg and Tyro
 **Things only you can fix on your PC**
 
 - **Stutter every few metres:** set **Chunks optimization** to **Disabled** in the Custom Shaders Patch settings.
-- **Join is greyed out:** a car or the track is missing. One missing car is enough. Most cars are mods by other people that we may not redistribute, so please get them from their creators.
+- **Join is greyed out:** a car or the track is missing. One missing car is enough. All server cars are original Kunos cars from the game and its DLC packs, so no car mods are needed.
 - **Install button is greyed out:** the download is probably running already, see **Ctrl+J**.
 - **No Teleport button:** update the track and Custom Shaders Patch.
 - **Checksum error:** reinstall the track or car that the message names.
